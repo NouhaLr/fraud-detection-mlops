@@ -1,0 +1,22 @@
+artifact_path: file:E:/ING4/ING4_DS/machine learning/fraud_detection_mlops/backend/mlruns/0/models/m-917baace8c9147398f5749045d035f0d/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.13.12
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.2.0
+mlflow_version: 3.10.1
+model_id: m-917baace8c9147398f5749045d035f0d
+model_size_bytes: 869345
+model_uuid: m-917baace8c9147398f5749045d035f0d
+prompts: null
+run_id: 294a38bf3b474656851bb926faf7d3a0
+utc_time_created: '2026-03-26 15:17:01.755063'
