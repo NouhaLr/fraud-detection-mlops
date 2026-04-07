@@ -1,0 +1,19 @@
+# Données lourdes
+data/creditcard.csv
+*.csv
+
+# Modèles
+models/*.pkl
+models/BEST_MODEL.pkl
+
+# Environnement virtuel
+venv/
+__pycache__/
+*.pyc
+
+# MLflow
+mlruns/
+
+# Autres fichiers temporaires
+.DS_Store
+.ipynb_checkpoints/
